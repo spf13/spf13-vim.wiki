@@ -8,19 +8,19 @@ Explanation of `curl`, `bootstrap`, and `spf13-vim-windows-install.cmd`.
 
 Overview of `.vimrc` sections. Links to specific breakdown pages.
 
-* Modeline and Notes
-* Environment
-* Bundles
-* General
-* Vim UI
-* Formatting
-* Key (re)Mappings
-* Plugins
-* GUI Settings
-* Functions
-* Use fork vimrc if available
-* Use local vimrc if available
-* Use local gvimrc if available and gui is running
+* [Modeline and Notes](wiki/vimrc-modeline)
+* [Environment](wiki/vimrc-environment)
+* [Bundles](wiki/vimrc-bundles)
+* [General](wiki/vimrc-general)
+* [Vim UI](wiki/vimrc-vim-ui)
+* [Formatting](wiki/vimrc-formatting)
+* [Key (re)Mappings](wiki/vimrc-key-remapping)
+* [Plugins](wiki/vimrc-plugins)
+* [GUI Settings](wiki/vimrc-gui-settings)
+* [Functions](wiki/vimrc-functions)
+* [Use fork vimrc if available](wiki/vimrc-fork)
+* [Use local vimrc if available](wiki/vimrc-local)
+* [Use local gvimrc if available and gui is running](wiki/vimrc-gvimrc)
 
 
 ## Bundles ##
