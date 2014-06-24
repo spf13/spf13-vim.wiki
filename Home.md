@@ -1,5 +1,10 @@
 # spf13-vim wiki #
 
+The FAQ contains answers to common questions that aren't yet documented elsewhere
+. Feel free to add yours (with answer)
+
+**[FAQ](wiki/faq)**
+
 ## Installation ##
 
 Explanation of `curl`, `bootstrap`, and `spf13-vim-windows-install.cmd`.
