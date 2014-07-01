@@ -1,3 +1,6 @@
+This FAQ is a work in progress. Many of these questions will be added (but commented out) to 
+the respective vim configuration files
+
 * How do disable auto close tags?
 
     Add `let g:autoclose_on = 0` to your `~/.vimrc.local` file
