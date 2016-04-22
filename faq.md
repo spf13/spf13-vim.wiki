@@ -17,4 +17,6 @@ the respective vim configuration files
 
   add `let g:DisableAutoPHPFolding = 1` to your `~/.vimrc.local`
   
-  
+* How can I collapse / uncollapse a single region
+
+  the easiest way is to use `za` in normal mode. This will toggle the collapsing of the current fold
